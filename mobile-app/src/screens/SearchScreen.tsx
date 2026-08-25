@@ -242,8 +242,6 @@ export default function SearchScreen() {
   );
 }
 
-const Colors = { primary: '#0066FF', muted: '#9CA3AF', background: '#F9FAFB', card: '#FFFFFF', text: '#111827' };
-
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: Colors.background },
   scroll: { padding: 20, paddingTop: 60 },
