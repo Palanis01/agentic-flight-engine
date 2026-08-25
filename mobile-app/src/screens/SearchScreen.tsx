@@ -17,7 +17,14 @@ import { useNavigation } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 import { useFlightStore } from '../store/flightStore';
 import { initiateFlightSearch, getSearchResult } from '../services/api';
-import { Colors, Typography, Spacing } from '../theme';
+
+const Colors = {
+  primary: "#0066FF",
+  muted: "#9CA3AF",
+  background: "#F9FAFB",
+  card: "#FFFFFF",
+  text: "#111827"
+};
 
 const CABIN_CLASSES = ['economy', 'premium_economy', 'business', 'first'] as const;
 
