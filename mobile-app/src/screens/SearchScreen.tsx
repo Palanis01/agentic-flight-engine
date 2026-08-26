@@ -14,7 +14,7 @@ import {
   Platform,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import { Ionicons } from '@expo/vector-icons';
+import { FontAwesome } from '@expo/vector-icons';
 import { useFlightStore } from '../store/flightStore';
 import { initiateFlightSearch, getSearchResult } from '../services/api';
 
