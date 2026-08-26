@@ -132,7 +132,7 @@ export default function SearchScreen() {
               onChangeText={setNaturalLanguage}
             />
             <TouchableOpacity style={styles.searchBtn} onPress={handleChatSearch}>
-              <Ionicons name="chatbubble-ellipses" size={18} color="#fff" />
+              <FontAwesome name="search" size={24} color={Colors.primary} />
               <Text style={styles.searchBtnText}>Ask Agent</Text>
             </TouchableOpacity>
           </View>
@@ -155,7 +155,7 @@ export default function SearchScreen() {
                 style={styles.swapBtn}
                 onPress={() => { setOrigin(destination); setDestination(origin); }}
               >
-                <Ionicons name="swap-horizontal" size={22} color={Colors.primary} />
+            <FontAwesome name="search" size={24} color={Colors.primary} />
               </TouchableOpacity>
               <View style={styles.half}>
                 <Text style={styles.label}>To</Text>
@@ -201,14 +201,14 @@ export default function SearchScreen() {
                 style={styles.counterBtn}
                 onPress={() => setPassengers((p) => Math.max(1, p - 1))}
               >
-                <Ionicons name="remove" size={20} color={Colors.primary} />
+              <FontAwesome name="search" size={24} color={Colors.primary} />
               </TouchableOpacity>
               <Text style={styles.counterText}>{passengers}</Text>
               <TouchableOpacity
                 style={styles.counterBtn}
                 onPress={() => setPassengers((p) => Math.min(9, p + 1))}
               >
-                <Ionicons name="add" size={20} color={Colors.primary} />
+              <FontAwesome name="search" size={24} color={Colors.primary} />
               </TouchableOpacity>
             </View>
 
@@ -237,7 +237,7 @@ export default function SearchScreen() {
                 <ActivityIndicator color="#fff" />
               ) : (
                 <>
-                  <Ionicons name="search" size={18} color="#fff" />
+                <FontAwesome name="search" size={24} color={Colors.primary} />
                   <Text style={styles.searchBtnText}>Search Flights</Text>
                 </>
               )}
